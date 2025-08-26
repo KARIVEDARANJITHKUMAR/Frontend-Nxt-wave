@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="health-dashboard">
+  <nav class="dashboard-sidebar">
+  <h2>HealthTrack</h2>
+  <ul class="list-style">
+    <li><a href="#">Overview</a></li>
+    <li><a href="#">Appointments</a></li>
+    <li><a href="#">Prescriptions</a></li>
+    <li><a href="#">Reports</a></li>
+    <li><a href="#">Settings</a></li>
+  </ul>
+</nav>
+
+
+    <div>
+      <h2 class="dashboard-header">
+        <div class="patient-profile">
+          <span>Ranjith Kumar</span>
+        </div>
+        <div class="notification">
+             <img src="https://res.cloudinary.com/edu123/image/upload/v1736564817/49081_1_zypk9o.png" alt="patient-photo" class="patient-photo">
+          <i class="fa-solid fa-bell"></i>
+        </div>
+      </h2>
+
+
+      <div class="doctor-appointments">
+        <h2>Scheduled Appointments</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Doctor</th>
+              <th>Specialization</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>25 Aug 2025</td>
+              <td>Dr.Ranjith</td>
+              <td>Pulmonologist</td>
+            </tr>
+            <tr>
+              <td>28 Aug 2025</td>
+              <td>Dr.Jyothi</td>
+              <td>General Surgeon</td>
+            </tr>
+          </tbody>
+        </table>
+    </div>
+    <div class="results">
+      <h2 class="reults-header">Test results</h2>
+      <div class="dashboard-metrics">
+         <div class="tests-result-card">
+          <i class="fa-solid fa-lungs"></i>
+          <h3>Oxygen Levels</h3>
+          <p>98%</p>
+        </div>
+        <div class="tests-result-card">
+          <i class="fa-solid fa-heart-circle-check""></i>
+          <h3>Heart Rate</h3>
+          <p>78 bpm</p>
+        </div>
+        <div class="tests-result-card">
+          <i class="fa-solid fa-weight-scale"></i>
+          <h3>BMI</h3>
+          <p>22.5</p>
+        </div>
+        <div class="tests-result-card">
+          <i class="fa-solid fa-tachometer-alt"></i>
+          <h3>Blood Pressure</h3>
+          <p>120/80 mmHg</p>
+        </div>
+      </div>
+    </div>
+
+      <div class="doctor-prescriptions">
+        <h2>Prescriptions</h2>
+        <ul>
+          <li><b>Dolo</b> -- 650mg, 2/day (Dr.Ranjith, 5 days)</li>
+          <li><b>Zerodol - P</b> -- 250mg, 3/day (Dr.Jyothi, 7 days)</li>
+        </ul>
+      </div>
+
+      <div class="profile-section">
+        <h2>Patient Profile</h2>
+        <p><b>Name:</b> Ranjith Kumar</p>
+        <p><b>Age:</b> 22</p>
+        <p><b>Gender:</b> Male</p>
+        <p><b>Email:</b> ranjith@gmail.com</p>
+        <p><b>Phone:</b> +91-9876543210</p>
+        <p><b>Doctor Assigned:</b> Dr.Jyothi</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
